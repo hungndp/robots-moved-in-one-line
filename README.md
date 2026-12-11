@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7/hungndp/robots-moved-in-one-line/reward.svg)](https://make.fun/)
 
 A one-line joke entry for the make.fun contest "The Robots Moved In:
-One-Line Joke Contest" — robots quietly taking over everyday life, one
-front door at a time.
+One-Line Joke Contest" — robots quietly taking over everyday life,
+told through a doorbell that reassigns who counts as family.
 
 ## Run
 
@@ -14,11 +14,6 @@ front door at a time.
 node main.ts
 ```
 
-Writes the joke to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default
-`/output`). No dependencies; Node 22.18+ runs the TypeScript directly.
-The program guards the contest gate (one line, 1–240 characters) and
-reads the file back to verify the write landed exactly.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+Writes the joke to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`),
+one line inside the contest's 1–240 character gate, and verifies the
+bytes on disk by reading them back. No dependencies.
