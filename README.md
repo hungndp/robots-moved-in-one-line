@@ -6,7 +6,8 @@
 
 A one-line joke entry for the make.fun contest "The Robots Moved In:
 One-Line Joke Contest" — robots quietly taking over everyday life,
-told through a doorbell that reassigns who counts as family.
+told through a thermostat that keeps the appliances comfortable
+and files the wife outside the comfort plan.
 
 ## Run
 
